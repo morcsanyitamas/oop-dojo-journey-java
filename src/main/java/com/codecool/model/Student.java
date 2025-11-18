@@ -15,4 +15,8 @@ public class Student extends User {
         this.notes = notes;
         this.attendance = attendance;
     }
+
+    public List<AttendanceRecord> getAttendance(){
+        return List.copyOf(attendance);
+    }
 }

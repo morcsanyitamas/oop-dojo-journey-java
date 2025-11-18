@@ -14,4 +14,12 @@ public abstract class User {
         this.startedDate = startedDate;
         this.email = email;
     }
+
+    public String getName(){
+        return name;
+    }
+
+    public LocalDate getStartedDate(){
+        return startedDate;
+    }
 }
